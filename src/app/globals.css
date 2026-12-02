@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+body {
+	background: #edf2ec;
+	color: #17362c;
+	font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.page-transition {
+	animation-duration: 360ms;
+	animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+	animation-fill-mode: both;
+}
+
+.page-transition-forward {
+	animation-name: page-enter-forward;
+}
+
+.page-transition-back {
+	animation-name: page-enter-back;
+}
+
+@keyframes page-enter-forward {
+	from {
+		opacity: 0;
+		transform: translateX(2rem);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@keyframes page-enter-back {
+	from {
+		opacity: 0;
+		transform: translateX(-2rem);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.page-transition {
+		animation: none;
+	}
+}
