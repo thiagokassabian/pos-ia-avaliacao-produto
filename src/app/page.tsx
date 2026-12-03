@@ -12,7 +12,11 @@ export default async function Home() {
 	return (
 		<div className="min-h-screen bg-[#fff7ec] text-[#241f34]">
 			<PlatformHeader />
-			<main className="mx-auto max-w-[78rem] px-5 pt-6 pb-14 sm:px-8 lg:pt-9">
+			<main
+				id="conteudo"
+				tabIndex={-1}
+				className="mx-auto max-w-[78rem] px-5 pt-6 pb-14 sm:px-8 lg:pt-9"
+			>
 				<section aria-labelledby="catalog-title">
 					<div className="relative isolate mb-8 overflow-hidden rounded-[1.6rem] bg-[#1d1533] px-6 py-9 text-[#fff6e9] sm:px-10 sm:py-12 lg:mb-10">
 						<div
@@ -33,9 +37,7 @@ export default async function Home() {
 							Abra um produto para conhecer seus detalhes e ler as avaliações.
 						</p>
 					</div>
-					<div className="page-transition page-transition-forward">
-						<ProductCatalog />
-					</div>
+					<ProductCatalog />
 				</section>
 			</main>
 		</div>

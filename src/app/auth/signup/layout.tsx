@@ -1,16 +1,6 @@
 import type { ReactNode } from "react";
+import { PlatformBrand } from "@/components/platform-brand";
 import "./signup.css";
-
-function Brand() {
-	return (
-		<p className="signup-brand">
-			<span aria-hidden="true" className="signup-symbol">
-				✦
-			</span>
-			Avaliação de Produto
-		</p>
-	);
-}
 
 export default function SignUpLayout({ children }: { children: ReactNode }) {
 	return (
@@ -21,7 +11,9 @@ export default function SignUpLayout({ children }: { children: ReactNode }) {
 					<i />
 					<i />
 				</div>
-				<Brand />
+				<div className="signup-desktop-brand">
+					<PlatformBrand dark />
+				</div>
 				<div className="signup-pitch">
 					<h2>
 						Sua experiência
@@ -62,10 +54,10 @@ export default function SignUpLayout({ children }: { children: ReactNode }) {
 					</figure>
 				</div>
 			</aside>
-			<section className="signup-main">
+			<section id="conteudo" tabIndex={-1} className="signup-main">
 				<div className="signup-content">
 					<div className="signup-mobile-brand">
-						<Brand />
+						<PlatformBrand />
 					</div>
 					{children}
 				</div>

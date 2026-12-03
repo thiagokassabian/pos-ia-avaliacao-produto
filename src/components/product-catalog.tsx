@@ -28,7 +28,6 @@ function ProductCard({ product }: { product: ProductSummary }) {
 		<li className="min-w-0">
 			<Link
 				href={`/products/${product.id}`}
-				transitionTypes={["nav-forward"]}
 				className="group block h-full rounded-2xl transition-transform duration-300 ease-out motion-safe:hover:-translate-y-2 focus-visible:-translate-y-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5c40cb] motion-reduce:transition-none"
 			>
 				<article className="relative flex h-full flex-col overflow-hidden rounded-2xl border border-[#dcd4e6] bg-[#fffcf7] shadow-[0_1px_2px_rgba(36,31,52,0.04)] transition-[border-color,box-shadow] duration-300 ease-out after:absolute after:right-0 after:bottom-0 after:left-0 after:h-1 after:origin-left after:scale-x-0 after:bg-gradient-to-r after:from-[#5c40cb] after:via-[#9c6ee8] after:to-[#d96fab] after:transition-transform after:duration-300 group-hover:border-[#9d87dc] group-hover:shadow-[0_24px_50px_-24px_rgba(68,43,132,0.65),0_12px_24px_-18px_rgba(36,31,52,0.5)] group-hover:after:scale-x-100 group-focus-visible:border-[#9d87dc] group-focus-visible:shadow-[0_18px_42px_-24px_rgba(68,43,132,0.6)] group-focus-visible:after:scale-x-100 motion-reduce:transition-none motion-reduce:after:transition-none">

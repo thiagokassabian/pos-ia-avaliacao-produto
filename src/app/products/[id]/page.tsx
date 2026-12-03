@@ -6,8 +6,8 @@ import {
 	listProductFeedback,
 	parseFeedbackCursor,
 } from "@/server/feedback";
-import { getProductById } from "@/server/products";
 import { getProductFeedbackSummary } from "@/server/product-feedback-summary";
+import { getProductById } from "@/server/products";
 import { getCurrentAccount } from "@/server/session";
 import { FeedbackForm } from "./feedback-form";
 import "./feedback.css";
@@ -43,14 +43,14 @@ export default async function ProductDetailsPage({
 	return (
 		<div className="product-details">
 			<PlatformHeader />
-			<main className="feedback-container">
+			<main id="conteudo" tabIndex={-1} className="feedback-container">
 				<nav aria-label="Navegação do catálogo">
 					<Link href="/" className="feedback-back">
 						<span aria-hidden="true">←</span>
 						<span className="feedback-link-label">Catálogo de produtos</span>
 					</Link>
 				</nav>
-				<div className="page-transition page-transition-back">
+				<div>
 					<div className="feedback-product">
 						{product.imageUrl && (
 							<div className="feedback-product-visual">
@@ -88,7 +88,9 @@ export default async function ProductDetailsPage({
 
 					<section className="feedback-ai-summary" aria-labelledby="resumo-ia">
 						<div className="feedback-ai-heading">
-							<span className="feedback-ai-mark" aria-hidden="true">✳</span>
+							<span className="feedback-ai-mark" aria-hidden="true">
+								✳
+							</span>
 							<div>
 								<h2 id="resumo-ia">Resumo das avaliações</h2>
 								<p>Uma leitura geral feita por inteligência artificial</p>
@@ -101,7 +103,10 @@ export default async function ProductDetailsPage({
 						</p>
 						{feedbackSummary.text && (
 							<p className="feedback-ai-count">
-								Com base em {feedbackSummary.feedbackCount} {feedbackSummary.feedbackCount === 1 ? "avaliação" : "avaliações"}
+								Com base em {feedbackSummary.feedbackCount}{" "}
+								{feedbackSummary.feedbackCount === 1
+									? "avaliação"
+									: "avaliações"}
 							</p>
 						)}
 					</section>

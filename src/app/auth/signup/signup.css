@@ -57,25 +57,6 @@
 	inset: 18%;
 	background: radial-gradient(ellipse at 50% 95%, #9783f463, transparent 50%);
 }
-.signup-brand {
-	display: flex;
-	align-items: center;
-	gap: 0.625rem;
-	font-size: 1rem;
-	font-weight: 700;
-	letter-spacing: -0.025em;
-}
-.signup-symbol {
-	display: grid;
-	place-items: center;
-	width: 2.25rem;
-	height: 2.25rem;
-	flex: none;
-	border-radius: 0.75rem;
-	background: #5c40cb;
-	color: #fff;
-	font-size: 1.125rem;
-}
 .signup-pitch {
 	width: min(100%, 39rem);
 	margin-block: auto;
@@ -315,7 +296,7 @@
 	.signup-story {
 		padding: 2.2rem max(1.5rem, 5vw);
 	}
-	.signup-story > .signup-brand {
+	.signup-desktop-brand {
 		display: none;
 	}
 	.signup-pitch {

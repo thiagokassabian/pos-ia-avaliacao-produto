@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PlatformBrand } from "@/components/platform-brand";
 import { SignOutButton } from "@/components/sign-out-button";
 import { getCurrentAccount } from "@/server/session";
 
@@ -13,31 +14,26 @@ export async function PlatformHeader() {
 		: "";
 
 	return (
-		<header className="border-b border-[#e7dded] bg-[#fffaf3] text-[#241f34]">
-			<div className="mx-auto flex min-h-17 max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-8">
-				<Link
-					href="/"
-					className="flex items-center gap-2.5 rounded-lg text-sm font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5c40cb] sm:text-base"
-				>
-					<span
-						aria-hidden="true"
-						className="grid size-8 shrink-0 place-items-center rounded-lg bg-[#5c40cb] text-base text-white"
-					>
-						✦
-					</span>
-					Avaliação de Produto
-				</Link>
+		<header className="relative border-b border-[#e7dded] bg-[#fffaf3] text-[#241f34]">
+			<div
+				aria-hidden="true"
+				className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#382066] via-[#7952dc] to-[#d6b6f2]"
+			/>
+			<div className="mx-auto flex min-h-20 max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-4 sm:px-8">
+				<PlatformBrand />
 				{account ? (
-					<div className="flex min-w-0 max-w-full items-center gap-2.5">
+					<div className="flex min-w-0 max-w-full items-center gap-3 sm:gap-4 sm:border-l sm:border-[#e8dff0] sm:pl-5">
 						<span
 							aria-hidden="true"
-							className="grid size-9 shrink-0 place-items-center rounded-full bg-[#eaddff] text-sm font-bold text-[#4f329a]"
+							className="grid size-10 shrink-0 place-items-center rounded-full bg-[#eee5fc] text-sm font-bold text-[#5133a1] ring-2 ring-white"
 						>
 							{initials}
 						</span>
-						<span className="min-w-0 break-words text-sm">
-							<span className="block font-semibold">{fullName}</span>
-							<span className="block text-xs text-[#686173]">
+						<span className="min-w-0 text-sm">
+							<span className="block truncate font-semibold leading-tight">
+								{fullName}
+							</span>
+							<span className="mt-1 block max-w-36 truncate text-xs text-[#776c83] sm:max-w-52">
 								{account.email}
 							</span>
 						</span>

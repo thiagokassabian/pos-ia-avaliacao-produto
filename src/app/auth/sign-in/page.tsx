@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
+import { PlatformBrand } from "@/components/platform-brand";
 import { getCurrentAccount } from "@/server/session";
 import { SignInForm } from "./sign-in-form";
 
@@ -12,20 +13,13 @@ export const metadata: Metadata = {
 export default async function SignInPage() {
 	if (await getCurrentAccount()) redirect("/");
 	return (
-		<main className="grid min-h-svh bg-[#fff7ec] text-[#241f34] lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)]">
+		<main
+			id="conteudo"
+			tabIndex={-1}
+			className="grid min-h-svh bg-[#fff7ec] text-[#241f34] lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)]"
+		>
 			<section className="mx-auto flex w-full max-w-[34rem] flex-col px-6 py-8 sm:px-10 lg:py-12">
-				<Link
-					href="/"
-					className="flex w-fit items-center gap-2.5 rounded-lg text-base font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#5c40cb]"
-				>
-					<span
-						aria-hidden="true"
-						className="grid size-9 place-items-center rounded-xl bg-[#5c40cb] text-lg text-white"
-					>
-						✦
-					</span>
-					Avaliação de Produto
-				</Link>
+				<PlatformBrand />
 				<div className="my-auto py-12 sm:py-16">
 					<h1 className="text-[clamp(2.5rem,5vw,3.25rem)] leading-tight font-bold tracking-[-0.055em]">
 						Entre na sua conta
