@@ -60,35 +60,21 @@
 .signup-brand {
 	display: flex;
 	align-items: center;
-	gap: 0.7rem;
+	gap: 0.625rem;
 	font-size: 1rem;
-	font-weight: 620;
+	font-weight: 700;
 	letter-spacing: -0.025em;
 }
 .signup-symbol {
-	display: inline-flex;
-	width: 2.45rem;
-	height: 2.45rem;
-	align-items: center;
-	justify-content: center;
-	gap: 3px;
-	background: linear-gradient(140deg, #b7a6ff, #7853df);
-	border-radius: 0.8rem;
-	box-shadow: inset 0 0 0 1px #ffffff40;
-	transform: rotate(-5deg);
-}
-.signup-symbol i {
-	width: 4px;
-	height: 11px;
-	border-radius: 4px;
-	background: #fff8ed;
-	transform: skewY(-16deg);
-}
-.signup-symbol i:nth-child(2) {
-	height: 23px;
-}
-.signup-symbol i:nth-child(3) {
-	height: 16px;
+	display: grid;
+	place-items: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	flex: none;
+	border-radius: 0.75rem;
+	background: #5c40cb;
+	color: #fff;
+	font-size: 1.125rem;
 }
 .signup-pitch {
 	width: min(100%, 39rem);

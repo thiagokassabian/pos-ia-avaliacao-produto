@@ -5,9 +5,7 @@ function Brand() {
 	return (
 		<p className="signup-brand">
 			<span aria-hidden="true" className="signup-symbol">
-				<i />
-				<i />
-				<i />
+				✦
 			</span>
 			Avaliação de Produto
 		</p>
@@ -26,19 +24,20 @@ export default function SignUpLayout({ children }: { children: ReactNode }) {
 				<Brand />
 				<div className="signup-pitch">
 					<h2>
-						Do feedback à<br />
-						<span>próxima decisão.</span>
+						Sua experiência
+						<br />
+						<span>faz a diferença.</span>
 					</h2>
 					<p>
-						Entenda o que funciona, descubra onde há atrito e escolha o que
-						melhorar no seu produto.
+						Compartilhe o que você achou dos produtos que usa e ajude outras
+						pessoas a fazer escolhas mais informadas.
 					</p>
 					<figure className="signup-sample">
 						<figcaption>
 							<span className="signup-sample-icon" aria-hidden="true">
 								“
 							</span>
-							Uma avaliação em contexto
+							Toda experiência conta
 						</figcaption>
 						<div className="signup-review">
 							<div className="signup-rating">
@@ -48,8 +47,7 @@ export default function SignUpLayout({ children }: { children: ReactNode }) {
 								<small>Exemplo de avaliação</small>
 							</div>
 							<blockquote>
-								“Encontrei o produto rápido, mas precisei de ajuda para
-								finalizar a compra.”
+								“O produto é fácil de usar e atendeu ao que eu precisava.”
 							</blockquote>
 						</div>
 						<div className="signup-insight">
@@ -57,8 +55,8 @@ export default function SignUpLayout({ children }: { children: ReactNode }) {
 								✦
 							</span>
 							<div>
-								<strong>Oportunidade de melhoria</strong>
-								<p>Simplificar a etapa de pagamento.</p>
+								<strong>Uma opinião que ajuda</strong>
+								<p>Detalhes reais fazem diferença na escolha.</p>
 							</div>
 						</div>
 					</figure>
